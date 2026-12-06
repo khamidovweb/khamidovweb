@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm Nurmuxammad Hamidov, an Information Technology student at Japan Digital University with a strong interest in Full Stack Development.<br><br>I enjoy building practical applications, exploring modern technologies, and solving real-world problems through code.<br><br>Currently, I'm developing my skills in Python, JavaScript, PHP, Laravel, and PostgreSQL, while exploring both frontend and backend development.<br><br>I'm passionate about continuous learning, collaboration, and creating meaningful software solutions.
+I'm Nurmuxammad Xamidov, an Information Technology student at Japan Digital University with a strong interest in Full Stack Development.<br><br>I enjoy building practical applications, exploring modern technologies, and solving real-world problems through code.<br><br>Currently, I'm developing my skills in Python, JavaScript, PHP, Laravel, and PostgreSQL, while exploring both frontend and backend development.<br><br>I'm passionate about continuous learning, collaboration, and creating meaningful software solutions.
 
 
 ## 🌐 Socials:
